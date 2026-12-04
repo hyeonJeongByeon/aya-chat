@@ -177,7 +177,7 @@ window.CLOVER3 = (function () {
     { d: 22, type: "t", q: "🤔 True or False: Spotify's original name was almost \"Soundify.\" 🎧",
       a: "Answer: TRUE! Spotify founders considered other names before settling on the name we know today." },
     { d: 23, type: "s", text: "Emperor penguins huddle in a rotating circle in Antarctic storms, so every penguin gets a turn in the warm center. Nobody's stuck on the outside the whole time 🐧" },
-    { d: 24, type: "t", q: "🤔 Which animal is known for having the ability to sleep while one half of its brain rests? 🐬\n\nA) Dolphin\nB) Dog\nC) Elephant\nD) Rabbit",
+    { d: 24, type: "t", q: "🤔 Which animal is known for having the ability to sleep while one half of its brain rests?\n\nA) Dolphin\nB) Dog\nC) Elephant\nD) Rabbit",
       a: "Answer: A! Dolphins can rest one half of their brain at a time so they can continue surfacing for air." },
     { d: 25, type: "s", text: "On Neptune it actually rains diamonds. Makes you think if it really does rain cats and dogs somewhere 🙀🐶" },
     { d: 26, type: "t", q: "🤔 Which animal sleeps the most hours per day? 😴\n\nA) Dog\nB) Koala\nC) Lion\nD) Dolphin",
