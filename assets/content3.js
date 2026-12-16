@@ -111,9 +111,9 @@ window.CLOVER3 = (function () {
     "I'm so glad today has brought you something to smile about 😊"
   ];
   const ackNeu = [
-    "Some days are just middle-of-the-road and that's completely normal. You're doing fine.",
+    "Some days are just middle-of-the-road and that's completely normal. You're doing okay.",
     "Coasting days are rest days in disguise. Give yourself some grace today 🌿",
-    "Hey, okay is okay. Not every day has to be amazing — and that's totally fine 💛",
+    "Hey, okay is okay. Not every day has to be amazing 💛",
     "It's okay to feel \"in between.\" Not every day has to be big.",
     "Steady is still progress.",
     "You don't have to force yourself to feel more than you do.",
@@ -241,7 +241,7 @@ window.CLOVER3 = (function () {
   const ackNegIdk = [
     "When things feel heavy, it makes sense if nothing comes to mind. It\u2019s okay if you don\u2019t want to fix it right now.",
     "Not knowing what might help is completely okay when you\u2019re feeling drained. You don\u2019t need to have all the answers right now.",
-    "Trying to figure out how to feel better is exhausting, especially when you\u2019re already feeling low. It\u2019s totally fine to not know today",
+    "Trying to figure out how to feel better is exhausting, especially when you\u2019re already feeling low. It\u2019s completely okay to not know today",
     "Feeling like nothing feels real when a hard day hits. Giving yourself space to just exist is enough right now.",
     "When you\u2019re completely tapped out, trying to find a fix feels impossible. Don\u2019t feel obligated to do anything right now.",
     "Feeling like nothing will help is so frustrating when you\u2019re already low. Just getting through the day speaks volumes to your resilience."
@@ -438,7 +438,7 @@ window.CLOVER3 = (function () {
     { ch: "Daily challenge: Organize one thing. It could be a drawer, your desk, or your phone home screen. Small wins count! ⭐️ I'll check in to see your progress tomorrow 😊",
       checkin: "What'd you get organized? Does it feel better to have it out of the way? ⭐️",
       done: "One less messy thing to think about — incredible relief",
-      notDone: "Hitting pause today is fine too, you can always try this again later." },
+      notDone: "Hitting pause today is okay too, you can always try this again later." },
     { ch: "Daily challenge: Try something new - it could be food, a coffee shop or restaurant, an activity. 🎉 I'm excited to find out what you tried tomorrow 😁",
       checkin: "What was the new thing you ended up trying? Would you do it again? 🎉",
       done: "Whether it was a new favorite or great story for later, trying is a win",

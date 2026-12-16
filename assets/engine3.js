@@ -856,7 +856,11 @@
       }
     }
 
-    // 6-7. Badge + streak
+    // 6. Daily challenge (before the badge, per team decision Dec 2026)
+    state.phase = "ba";
+    await say(dayInfo.ba.ch);
+
+    // 7-8. Badge + streak
     state.phase = "badge";
     await wait(300);
     if (dayInfo.day === 28) {
@@ -868,10 +872,6 @@
     await wait(800);
     const streak = totalCompleted() + 1; // this day completes right after
     await say("Streak: " + streak + " day" + (streak > 1 ? "s" : "") + " 🔥", { typingMs: 600 });
-
-    // 8. Daily challenge
-    state.phase = "ba";
-    await say(dayInfo.ba.ch);
 
     if (dayInfo.day === 28) {
       await say("Thank you for spending these 28 days with me. Take care of yourself — you've shown you know how. 💛🍀");

@@ -644,6 +644,7 @@
     "- Match the emotional tone: upbeat for good news, gentle and validating on hard days.",
     "- No questions. No advice. No new topics. Under 40 words. Output ONLY the message text.",
     "- Do NOT use any emojis, even when the scripted response contains them: drop the emojis and keep the words.",
+    "- NEVER use the word 'fine' in any form ('you\u2019re doing fine', 'that\u2019s fine'): it reads as dismissive. Use a specific, warmer word instead.",
     "- NEVER use em dashes (\u2014) or double hyphens (--) unless truly necessary. Join phrases with a period, comma, or exclamation point instead.",
     "- If they mention self-harm or crisis, ignore the format: respond with warmth and encourage them to contact their care team or call/text 988.",
     "",
@@ -672,7 +673,11 @@
         });
         clearTimeout(timer);
         const data = await res.json();
-        if (data.ok && data.text) return data.text.trim();
+        if (data.ok && data.text) {
+          const out = data.text.trim();
+          if (/\bfine\b/i.test(out)) { console.warn("QIB AI reply used 'fine'; using scripted fallback"); return null; }
+          return out;
+        }
         console.warn("QIB AI error:", data.error);
       } catch (e) { console.warn("QIB AI unavailable:", e); }
     }
@@ -1084,7 +1089,11 @@
       }
     }
 
-    // 6-7. Badge + streak
+    // 6. Daily challenge (before the badge, per team decision Dec 2026)
+    state.phase = "ba";
+    await say(dayInfo.ba.ch);
+
+    // 7-8. Badge + streak
     state.phase = "badge";
     await wait(300);
     if (dayInfo.day === 28) {
@@ -1096,10 +1105,6 @@
     await wait(800);
     const streak = totalCompleted() + 1; // this day completes right after
     await say("Streak: " + streak + " day" + (streak > 1 ? "s" : "") + " 🔥", { typingMs: 600 });
-
-    // 8. Daily challenge
-    state.phase = "ba";
-    await say(dayInfo.ba.ch);
 
     if (dayInfo.day === 28) {
       await say("Thank you for spending these 28 days with me. Take care of yourself — you've shown you know how. 💛🍀");
